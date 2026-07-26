@@ -1,0 +1,20 @@
+.header {
+  padding: 20px 28px;
+  border-bottom: 1px solid #cccccc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.navigation {
+  display: flex;
+  gap: 20px;
+}
+
+.link {
+  font-size: 18px;
+  color: #000000;
+  text-decoration: none;
+}
+
+.active {
+  color: #e63961;
+}

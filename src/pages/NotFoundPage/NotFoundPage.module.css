@@ -1,0 +1,20 @@
+.page {
+  padding: 20px;
+}
+
+.code {
+  display: none;
+}
+
+.title {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+.text {
+  margin-bottom: 16px;
+}
+
+.link {
+  color: #0000ee;
+}

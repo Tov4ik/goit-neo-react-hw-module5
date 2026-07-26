@@ -1,0 +1,35 @@
+.list {
+  margin: 0;
+  padding-left: 40px;
+  list-style: disc;
+}
+
+.item {
+  margin-bottom: 4px;
+}
+
+.link {
+  color: #0000ee;
+}
+
+.image,
+.placeholder {
+  display: none;
+}
+
+.content {
+  display: inline;
+  padding: 0;
+}
+
+.title {
+  display: inline;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+.date {
+  display: none;
+}

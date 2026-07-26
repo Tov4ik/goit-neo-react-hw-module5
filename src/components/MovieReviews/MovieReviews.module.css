@@ -1,0 +1,36 @@
+.section {
+  padding-top: 16px;
+}
+
+.title {
+  display: none;
+}
+
+.list {
+  margin: 0;
+  padding-left: 36px;
+  list-style: disc;
+}
+
+.item {
+  margin-bottom: 24px;
+}
+
+.author {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.content {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.error {
+  margin: 20px;
+  color: #cc0000;
+}
+
+.message {
+  margin: 20px;
+}

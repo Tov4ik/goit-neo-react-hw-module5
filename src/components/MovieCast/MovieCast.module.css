@@ -1,0 +1,58 @@
+.section {
+  padding-top: 16px;
+}
+
+.title {
+  display: none;
+}
+
+.list {
+  margin: 0;
+  padding-left: 36px;
+  list-style: disc;
+}
+
+.item {
+  margin-bottom: 18px;
+}
+
+.image,
+.placeholder {
+  width: 90px;
+  height: 135px;
+  margin-bottom: 12px;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eeeeee;
+}
+
+.content {
+  padding: 0;
+}
+
+.name {
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.character {
+  margin: 0;
+}
+
+.error {
+  margin: 20px;
+  color: #cc0000;
+}
+
+.message {
+  margin: 20px;
+}

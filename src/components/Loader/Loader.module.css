@@ -1,0 +1,11 @@
+.wrapper {
+  padding: 20px;
+}
+
+.loader {
+  display: none;
+}
+
+.text {
+  margin: 0;
+}
